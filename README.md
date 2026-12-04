@@ -28,3 +28,7 @@ python run_selftest_docs.py
 ## 协议
 
 代码以 MIT 协议开源。
+
+## Skill 封装
+
+仓库根目录带 `SKILL.md`（Agent Skills 格式）：name/description 前言＋用法与输出说明，可直接挂入支持技能的智能体。
