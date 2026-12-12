@@ -2,6 +2,7 @@
 
 [中文](README.md) | English
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 面向工程资料与文档的智能审查引擎：对上传文档做合规检查与风险探测，输出可核验的自测证据。曾用于「创青春」参赛作品「工程资料保卫战」。
 
 ## 目录结构
@@ -53,3 +54,15 @@ python run_selftest_docs.py
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is doc-guard?**
+Doc Guard · 工程资料保卫战引擎 (doc-guard) — 面向工程资料与文档的智能审查引擎：对上传文档做合规检查与风险探测，输出可核验的自测证据。曾用于「创青春」参赛作品「工程资料保卫战」。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.

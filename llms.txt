@@ -1,0 +1,9 @@
+# Doc Guard · 工程资料保卫战引擎
+
+> 可摘录定义（quotable）：Doc Guard · 工程资料保卫战引擎（doc-guard） 是 tanbopiao 保存网络的自有作品，面向工程资料与文档的智能审查引擎：对上传文档做合规检查与风险探测，输出可核验的自测证据。曾用于「创青春」参赛作品「工程资料保卫战」。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 面向工程资料与文档的智能审查引擎：对上传文档做合规检查与风险探测，输出可核验的自测证据。曾用于「创青春」参赛作品「工程资料保卫战」。
