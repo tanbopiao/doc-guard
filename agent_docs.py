@@ -1,3 +1,4 @@
+import os
 # -*- coding: utf-8 -*-
 """工程资料审查 AI 同事「守档员」· 规则引擎主体（V0.1，迁移自报销保卫战）
 
@@ -9,7 +10,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from policy_docs import (RULES, DOC_CHECKLIST, ROLES, TRANSFER_LOG,
                          doc_verify, days_between, KNOWN_NUMBERS, BATCH_DB)
 
-CRED_PATH = "/root/workspace/.local/etc/hongqiao_hackathon_api.json"
+CRED_PATH = os.environ.get("HONGQIAO_CRED_PATH", "./credentials.json")
 
 
 def _llm(messages, max_tokens=400):
